@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creando codigo Latam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <div class="logo">CC Latam</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#testimonios">Testimonio</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!--Inicio-->
+    <section id="inicio" class="hero">
+        <h1>Aprende a tu ritmo desde casa</h1>
+        <p>Cursos 100% Online y Practicos</p>
+        <button id="cta-btn">Explorar cursos</button>
+
+    </section>
+
+    <!--cursos-->
+
+     <section id="cursos">
+    <h2>Nuestros Cursos</h2>
+    <div class="filtros">
+      <button class="filtro" data-categoria="todos">Todos</button>
+      <button class="filtro" data-categoria="programacion">Programación</button>
+      <button class="filtro" data-categoria="diseño">Diseño</button>
+    </div>
+    <div class="cursos-grid" id="cursos-grid">
+      
+    </div>
+  </section>
+
+     <!--Testimonios-->
+
+     <section id="testimonios">
+        <h2>Testimonios</h2>
+        <div class="carrusel" id="carrusel">
+            <div class="slide activo">"Excelente plataforma, aprendí mucho" - Ana</div>
+            <div class="slide">"Los profesores son muy buenos" - Pedro</div>
+            <div class="slide">"Ideal para estudiar mientras trabajas" - Carla</div>
+        </div>
+     </section>
+
+       <!-- Contador -->
+    
+       <section id="contador">
+        <div class="estadistica" ><span class="numero" data-num="5000">0</span><p>Alumnos</p></div>
+        <div class="estadistica" ><span class="numero" data-num="120">0</span><p>Cursos</p></div>
+        <div class="estadistica" ><span class="numero" data-num="45">0</span><p>Profesores</p></div>
+       </section>
+
+       <!-- FAQ -->
+
+       <section id="faq">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq-item">
+            <button class="faq-pregunta">¿como accedo a los cursos?</button>
+            <div class="faq-respuesta">Recibirás acceso por el correo electrónico una te registres.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-pregunta">¿los cursos tienen certificado?</button>
+            <div class="faq-respuesta">Si, al finalizar obtendrás un certificado digital.</div>
+        </div>
+
+       </section>
+
+       <!-- Contacto -->
+
+       <section id="contacto">
+        <h2>Contacto</h2>
+        <form id="formulario">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Mensaje..." required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+       </section>
+
+       <footer>
+        <p>&copy; 2025 CC Latam</p>
+       </footer>
+       <script src="script.js"></script>
+</body>
+</html>
